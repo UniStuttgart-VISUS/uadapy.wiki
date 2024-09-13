@@ -4,6 +4,7 @@ This is a list of common variable/parameter names. To keep the API consistent pl
 Sometimes we need to be more precise when there are multiple `n` 
   * `n_samples` - number of samples
   * `n_dims` - number of dimensions
+  * `n_rows`, `n_cols`, ...
 * `_hi`, `_lo` - used to indicate *high-dimensional* and *low-dimensional* (for dimensionality reduction), e.g. `elements_hi`
 * `distributions`, `distribs` - used for list of `Distribution` instances
 
