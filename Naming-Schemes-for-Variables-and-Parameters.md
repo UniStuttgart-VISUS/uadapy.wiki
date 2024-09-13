@@ -7,5 +7,7 @@ Sometimes we need to be more precise when there are multiple `n`
   * `n_rows`, `n_cols`, ...
 * `_hi`, `_lo` - used to indicate *high-dimensional* and *low-dimensional* (for dimensionality reduction), e.g. `elements_hi`
 * `distributions`, `distribs` - used for list of `Distribution` instances
-
+* `_labels` - used to indicate a list of labels for something, e.g.
+  * `distrib_labels` - list of labels for each distribution
+  * `dim_labels` - list of labels for each dimension (data attribute names)
 TODO ...
