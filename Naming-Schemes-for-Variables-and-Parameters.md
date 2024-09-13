@@ -14,4 +14,3 @@ used for list of `Distribution` instances
 used to indicate a list of labels for something, e.g.
   * `distrib_labels` - list of labels for each distribution
   * `dim_labels` - list of labels for each dimension (data attribute names)
-TODO ...
